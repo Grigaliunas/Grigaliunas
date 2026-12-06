@@ -1,4 +1,4 @@
-# Prof. Dr. Šarūnas Grigaliūnas
+# Dr. Šarūnas Grigaliūnas
 
 I work on cybersecurity problems in which technical depth must be joined to governance: the transition to post-quantum cryptography, the security and assessment of artificial intelligence, digital evidence, and cyber resilience. I have been engaged in the field since 1999; this profile collects independent research software and public artefacts, with the canonical record at [sarunasgrigaliunas.lt](https://sarunasgrigaliunas.lt). I work through [Qacker](https://qacker.com), which describes itself as a quantum hacker mindset for the post-quantum age: curious, adversarial, and built under responsible disclosure.
 
@@ -52,4 +52,4 @@ Publications and persistent identifiers are listed on [sarunasgrigaliunas.lt](ht
 
 </details>
 
-Prof. Dr. Šarūnas Grigaliūnas
+Dr. Šarūnas Grigaliūnas
